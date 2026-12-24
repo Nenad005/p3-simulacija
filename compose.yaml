@@ -1,0 +1,11 @@
+services:
+  frontend:
+    build: .
+    # TODO D2: port, runtime env, razvojni mount-ovi i zavisnost od zdrave baze.
+
+  database:
+    image: postgres:17
+    # TODO D3: kredencijali, host port, trajni podaci i healthcheck.
+
+volumes:
+  p3_pgdata:
